@@ -13,6 +13,7 @@ brew install --cask warp;
 brew install --cask discord;
 brew install --cask notion;
 brew install --cask canva;
+brew install --cask vorssaint
 
 echo 'export JAVA_HOME="/opt/homebrew/opt/openjdk@17"
 export ANDROID_HOME="/opt/homebrew/Caskrooom/android-platform-tools"
